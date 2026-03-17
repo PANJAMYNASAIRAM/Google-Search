@@ -1,3 +1,57 @@
+
+##Project Description
+
+The Google Suggestions App is a React-based application that mimics the search suggestion feature of Google. As users type in the search bar, a list of relevant suggestions is dynamically displayed based on the input.
+
+This project highlights key React concepts such as controlled components, real-time filtering, and component communication using props. 
+
+##Features
+
+🔍 Live Search Suggestions
+Displays suggestions instantly as the user types.
+
+⚡ Real-time Filtering
+Filters suggestions dynamically using input text.
+
+🖱️ Click to Autofill
+Clicking a suggestion fills the search input automatically.
+
+🔁 Reusable Components
+Uses SuggestionItem component for rendering each suggestion.
+
+🎯 Case-Insensitive Search
+Matches suggestions regardless of uppercase or lowercase input.
+
+📱 Responsive UI
+Clean and adaptable design for different screen sizes.
+
+##Technologies Used 
+
+React JS
+
+JavaScript (ES6+)
+
+HTML5
+
+CSS3
+
+JSX
+
+Class Components
+
+
+##Installation Steps
+
+1. Clone the repository git clone https://github.com/PANJAMYNASAIRAM/Google-Search.git
+2. Go to project folder "cd Google-Search"
+3. Install dependencies "npm install"
+4. Start the project "npm start"
+   
+##Live Demo
+
+https://PANJAMYNASAIRAM.github.io/Google-Search
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
