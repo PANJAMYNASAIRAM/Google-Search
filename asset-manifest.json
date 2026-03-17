@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Google-Search/static/css/main.e92466a7.css",
+    "main.js": "/Google-Search/static/js/main.979cf689.js",
+    "static/js/453.93623084.chunk.js": "/Google-Search/static/js/453.93623084.chunk.js",
+    "index.html": "/Google-Search/index.html",
+    "main.e92466a7.css.map": "/Google-Search/static/css/main.e92466a7.css.map",
+    "main.979cf689.js.map": "/Google-Search/static/js/main.979cf689.js.map",
+    "453.93623084.chunk.js.map": "/Google-Search/static/js/453.93623084.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e92466a7.css",
+    "static/js/main.979cf689.js"
+  ]
+}
